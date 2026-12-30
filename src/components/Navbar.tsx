@@ -71,10 +71,7 @@ export default function Navbar() {
             <Logo width={150} height={36} className="h-9 w-auto block" priority />
           </Link>
           <form onSubmit={onSearch} className="relative flex-1 hidden md:block">
-            <div className="flex items-center border border-slate-300 rounded-full px-4 py-2 bg-white focus-within:border-[#0755B8] focus-within:ring-1 focus-within:ring-[#0755B8]">
-              <Search className="w-4 h-4 text-slate-500 mr-2" />
-              <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search for products, brands and more" className="w-full bg-transparent outline-none text-sm" />
-            </div>
+           
             {suggestions.length > 0 && (
               <div className="absolute mt-1 w-full bg-white border border-slate-200 rounded-xl shadow-lg overflow-hidden z-20">
                 {suggestions.map((s) => (
