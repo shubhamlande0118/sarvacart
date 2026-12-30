@@ -52,7 +52,7 @@ export default async function HomePage() {
               <span className="text-[#FF6500]">All in One Cart.</span>
             </h1>
             <p className="text-lg text-slate-600 max-w-lg leading-relaxed">
-              Discover electronics, jewellery, fashion, and fragrances in a premium shopping experience built for trust, speed, and delight.
+              Discover , jewellery, fashion,  in a premium shopping experience built for trust, speed, and delight.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/products" className="inline-flex items-center justify-center gap-2 bg-[#071A36] text-white px-6 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#0755B8] transition hover:-translate-y-1">
