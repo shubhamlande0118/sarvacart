@@ -54,7 +54,7 @@ export default function Navbar() {
     router.push("/");
   }
 
-  const cats = [["Electronics", "/electronics"], ["Jewellery", "/jewellery"], ["Men's Wear", "/mens-fashion"], ["Ladies' Wear", "/womens-fashion"], ["Perfumes", "/perfumes-fragrances"]];
+  const cats = [["Jewellery", "/jewellery"], ["Men's Wear", "/mens-fashion"], ["Ladies' Wear", "/womens-fashion"]];
 
   return (
     <header className="sticky top-0 z-50">
