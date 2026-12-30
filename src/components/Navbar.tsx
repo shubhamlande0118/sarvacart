@@ -75,9 +75,7 @@ export default function Navbar() {
             {suggestions.length > 0 && (
               <div className="absolute mt-1 w-full bg-white border border-slate-200 rounded-xl shadow-lg overflow-hidden z-20">
                 {suggestions.map((s) => (
-                  <button key={s.id} type="button" onClick={() => { setSuggestions([]); setQ(""); router.push(`/product/${s.slug}`); }} className="w-full text-left px-4 py-2 hover:bg-slate-50 text-sm">
-                    <span className="font-medium">{s.title}</span> <span className="text-slate-500">• {s.brand}</span>
-                  </button>
+                  
                 ))}
               </div>
             )}
